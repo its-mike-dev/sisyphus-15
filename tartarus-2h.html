@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TARTARUS // 2H — Custom Map for White Knuckle</title>
+<meta name="description" content="TARTARUS // 2H — custom map for White Knuckle. A tower of concrete slabs growing exponentially downward: two minutes up to the finish, two hours down to the last slab.">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<div id="archnavbar">
+  <div class="wrap">
+    <span id="logo">TARTARUS // 2H</span>
+    <ul id="archnavbarlist">
+      <li><a href="#download">Download</a></li>
+      <li><a href="#screenshots">Screenshots</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#install">Installation</a></li>
+      <li><a href="#notes">Release Notes</a></li>
+      <li><a href="./index.html">SISYPHUS&nbsp;//&nbsp;15</a></li>
+    </ul>
+  </div>
+</div>
+
+<div id="content" class="wrap">
+
+<main class="page-main">
+
+  <h1>TARTARUS // 2H</h1>
+  <p class="intro">
+    Custom map for
+    <a href="https://store.steampowered.com/app/3195790/White_Knuckle/" rel="noopener">White&nbsp;Knuckle</a>.
+    A tower of concrete slabs, each one below wider than the one above it. Two minutes of climbing
+    gets you to the finish. Going the other way takes two hours — and ends on a slab with one note on it.
+  </p>
+
+  <h2 id="download">Download</h2>
+
+  <p class="dl">
+    <a class="dl-link" href="./downloads/TARTARUS_2H_v1.0.zip" download>TARTARUS_2H_v1.0.zip</a>
+    <span class="dl-meta">(<span data-field="size">0.94 MB</span>)</span>
+  </p>
+
+  <table class="release">
+    <tr><th>Current release</th><td data-field="version">1.0</td></tr>
+    <tr><th>Requires</th><td>White Knuckle (latest Steam release), BepInEx 5, WKMapLoader 1.3.2</td></tr>
+    <tr><th>File size</th><td data-field="size">0.94 MB</td></tr>
+    <tr>
+      <th>SHA-256</th>
+      <td><code data-field="sha256">9c306279240a04567532b4f43fea8ee749aabe0bb2d270f5a720670ee50349d4</code>
+        <a class="copy" href="#" data-copy-from="[data-field=sha256]">copy</a></td>
+    </tr>
+    <tr><th>Thunderstore</th>
+      <td><a href="https://thunderstore.io/c/white-knuckle/p/WK_Maps_Mods/TARTARUS_2H/" rel="noopener">WK_Maps_Mods / TARTARUS_2H</a>
+        — one-click install in r2modman / Gale</td></tr>
+  </table>
+
+  <p>See the <a href="#install">installation instructions</a> below.</p>
+
+  <h2 id="screenshots">Screenshots</h2>
+
+  <ul class="shots" id="shots">
+    <li><a href="./assets/renders/tartarus_01.jpg"><img src="./assets/renders/tartarus_01.jpg" alt="Concrete slabs stacked down a shaft" loading="lazy"><span>Slabs going down</span></a></li>
+  </ul>
+
+  <h2 id="about">About the map</h2>
+
+  <ul>
+    <li>A single vertical structure: slabs stacked down a shaft, each one below larger than the last,
+        so the fall gets easier the deeper you go.</li>
+    <li><strong>Up:</strong> a short, hard climb on rebar — roughly two minutes to the finish at the top.</li>
+    <li><strong>Down:</strong> a two-hour descent, braking on rebar from slab to slab. There is no way
+        back up and nothing to collect: the only thing at the bottom is a note.</li>
+    <li>Notes you can pick up and read on the way, plus a vending machine, injectors and rebar
+        scattered along the route.</li>
+    <li>Nothing to activate, no console commands — the map starts as soon as you load it.</li>
+  </ul>
+
+  <h2 id="install">Installation</h2>
+
+  <p>Requirements: White Knuckle with
+     <a href="https://github.com/BepInEx/BepInEx/releases" rel="noopener">BepInEx&nbsp;5&nbsp;(x64)</a>
+     and <a href="https://gcdn.thunderstore.io/live/repository/packages/Lakisa-WKMapLoader-1.3.2.zip" rel="noopener">WKMapLoader&nbsp;1.3.2</a>.</p>
+
+  <h3>r2modman / Gale</h3>
+
+  <ol class="steps">
+    <li>Search for <strong>TARTARUS_2H</strong> in the White Knuckle community and install it —
+      WKMapLoader comes along as a dependency.</li>
+    <li>Launch the game through the mod manager, open the <strong>CUSTOM</strong> tab and pick
+      <strong>TARTARUS&nbsp;//&nbsp;2H</strong>.</li>
+  </ol>
+
+  <h3>Windows / Manual</h3>
+
+  <ol class="steps">
+    <li>
+      Extract <code>TARTARUS_2H_v1.0.zip</code> into your plugins folder:
+      <code class="path">White Knuckle/BepInEx/plugins/</code>
+      <a class="copy" href="#" data-copy="White Knuckle/BepInEx/plugins/">copy</a>
+      <br>The archive contains <code>WKInteractiveSpawner/</code> and
+      <code>WKMapLoader/maps/the_mega_untitled.*</code> — keep the folder structure intact:
+<pre>White Knuckle/
+└── BepInEx/
+    └── plugins/
+        ├── WKInteractiveSpawner/
+        └── WKMapLoader/
+            └── maps/
+                └── the_mega_untitled.*</pre>
+    </li>
+    <li>Launch White Knuckle, open the <strong>CUSTOM</strong> tab, cycle with <code>&lt;</code> / <code>&gt;</code> to <strong>TARTARUS&nbsp;//&nbsp;2H</strong> and click <strong>PLAY</strong>.</li>
+    <li><code>F8</code> reloads the map, <code>F9</code> puts you back at the spawn.</li>
+  </ol>
+
+  <p><code>WKInteractiveSpawner</code> is a small plugin shipped with the map: it adds the
+     <code>wk_item</code> and <code>wk_vendor</code> tags the rebar, injectors and the vending
+     machine are built on. Without it the structure still loads, but those objects do not appear.</p>
+
+  <h2 id="notes">Release notes</h2>
+
+  <h3>v1.0</h3>
+  <ul>
+    <li>TARTARUS // 2H: a shaft of concrete slabs that grow exponentially wider with depth.</li>
+    <li>Two routes out of the same spawn — a two-minute climb to the finish, or a two-hour fall.</li>
+    <li>One note on the last slab at the bottom, and notes along the way.</li>
+    <li>Vending machine, injectors and rebar through the route (WK Interactive Spawner 1.4.0 bundled).</li>
+    <li>No console commands: everything starts automatically on load.</li>
+  </ul>
+
+  <h2 id="credits">Credits</h2>
+
+  <table class="release">
+    <tr><th>Map</th><td data-field="author">Mike</td></tr>
+    <tr><th>Built on</th><td>BepInEx 5, WKMapLoader 1.3.2</td></tr>
+    <tr><th>Game</th><td>White Knuckle by Dark Machine Games</td></tr>
+    <tr><th>Links</th><td>
+      <a href="https://github.com/its-mike-dev/sisyphus-15" rel="noopener">Source (GitHub)</a>
+      <span class="slot"> · <a href="https://discord.gg/Nqj8FjtP8c" data-link="discord" rel="noopener">Discord (WK&nbsp;//&nbsp;Maps&nbsp;&amp;&nbsp;Mods)</a></span>
+    </td></tr>
+    <tr><th>Other map</th><td><a href="./index.html">SISYPHUS&nbsp;//&nbsp;15</a></td></tr>
+  </table>
+
+</main>
+
+</div>
+
+<div id="footer" class="wrap">
+  <p>Unofficial fan-made content. Not affiliated with or endorsed by the developers of White Knuckle.</p>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>
