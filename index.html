@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SISYPHUS // 15 — Custom Map for White Knuckle</title>
-<meta name="description" content="SISYPHUS // 15 — custom megacomplex map and gameplay mod for White Knuckle. 15 radar stations, escalating pursuers, roof evacuation elevator.">
+<title>SISYPHUS // 15 | Custom Map for White Knuckle</title>
+<meta name="description" content="SISYPHUS // 15. Custom megacomplex map and gameplay mod for White Knuckle with 15 radar stations, Dead Face pursuers and a roof evacuation elevator.">
 <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -32,12 +32,12 @@
   <p class="intro">
     Custom megacomplex map and gameplay mod for
     <a href="https://store.steampowered.com/app/3195790/White_Knuckle/" rel="noopener">White&nbsp;Knuckle</a>.
-    A 360° brutalist concrete structure suspended in fog: fifteen radar stations, a rising Mass,
-    and one evacuation elevator out.
+    A 360° brutalist concrete structure hanging in fog. Fifteen radar stations, a rising Mass,
+    one evacuation elevator out.
   </p>
 
   <p class="intro">
-    New map: <a href="./tartarus-2h.html"><strong>TARTARUS&nbsp;//&nbsp;2H</strong></a> — a tower of
+    New map: <a href="./tartarus-2h.html"><strong>TARTARUS&nbsp;//&nbsp;2H</strong></a>, a tower of
     concrete slabs growing wider with every floor down. Two minutes up to the finish, or two hours
     down to the last slab.
   </p>
@@ -77,15 +77,15 @@
   <h2 id="about">About the map</h2>
 
   <ul>
-    <li>360° brutalist concrete megastructure suspended in fog: 573 towers to a 13.2 km horizon,
+    <li>360° brutalist concrete megastructure hanging in fog. 573 towers to a 13.2 km horizon,
         63 of them playable across three sails.</li>
-    <li>Fifteen Radar stations are placed at random every run — five per sail — and pump down the
+    <li>Fifteen Radar stations are placed at random every run, five per sail, and pump down the
         rising Mass as you bring them online.</li>
     <li>Toggleable tactical radar map covering all three sails (<code>M</code>).</li>
-    <li>Survive escalating Dead Face / Remains pursuers stalking through the mist.</li>
+    <li>Dead Face and Remains pursuers stalk you through the mist and get worse the longer you stay.</li>
     <li>Scavenge Rusty, Gold and Platinum Roaches and restock at unlimited corner Vending Machines
         (Injector, Blink Eye, Pills).</li>
-    <li>At 15/15 a green beacon lights over the starting tower: take the Tether Evacuation Elevator
+    <li>At 15/15 a green beacon lights over the starting tower. Take the Tether Evacuation Elevator
         on its roof for an instant clear.</li>
   </ul>
 
@@ -103,7 +103,7 @@
       <code class="path">White Knuckle/BepInEx/plugins/</code>
       <a class="copy" href="#" data-copy="White Knuckle/BepInEx/plugins/">copy</a>
       <br>The archive contains <code>TrackAppearance/</code>, <code>StationMap/</code> and
-      <code>WKMapLoader/maps/TRACK_start_test.*</code> — keep the folder structure intact:
+      <code>WKMapLoader/maps/TRACK_start_test.*</code>. Keep the folder structure intact:
 <pre>White Knuckle/
 └── BepInEx/
     └── plugins/
@@ -114,11 +114,11 @@
                 └── TRACK_start_test.*</pre>
     </li>
     <li>Launch White Knuckle, open the <strong>CUSTOM</strong> tab, cycle with <code>&lt;</code> / <code>&gt;</code> to <strong>SISYPHUS&nbsp;//&nbsp;15</strong> and click <strong>PLAY</strong>.</li>
-    <li>Press <code>M</code> in game to cycle the tactical map: compact, expanded, off.
+    <li>Press <code>M</code> in game to cycle the tactical map between compact, expanded and off.
       Key and startup state can be changed in
       <code class="path">BepInEx/config/local.whiteknuckle.stations.cfg</code>
       (<code>MapToggleKey</code>, <code>ShowTacticalMap</code>).</li>
-    <li>No console commands required — everything starts automatically.</li>
+    <li>No console commands required. Everything starts automatically.</li>
   </ol>
 
   <h3 id="install-video">Linux install &amp; launch walkthrough (1:19)</h3>
@@ -138,7 +138,7 @@
     <li>Escalating multi-Face Dead Face phases (2 / 6 / 10 / 13 activations) + slow atmospheric Remains.</li>
     <li>Unlimited grounded corner Vending Machines (1-roach 5× turbo Injector, Blink Eye, Pills) &amp; 200-item inventory capacity.</li>
     <li>Rusty / Gold / Platinum Roach economy across all 3 sails.</li>
-    <li>No console commands: everything starts automatically on load.</li>
+    <li>No console commands. Everything starts automatically on load.</li>
   </ul>
 
   <h2 id="credits">Credits</h2>
@@ -187,7 +187,7 @@
 <aside id="cli-sidebar" aria-label="Linux and Steam Deck CLI installation">
   <div class="cli-head">
     <h2>Linux / Steam Deck (CLI)</h2>
-    <a class="copy" href="#" data-copy-join="#cmd-1,#cmd-2,#cmd-3,#cmd-4,#cmd-5">copy 1–5</a>
+    <a class="copy" href="#" data-copy-join="#cmd-1,#cmd-2,#cmd-3,#cmd-4,#cmd-5">copy 1-5</a>
   </div>
   <p class="cli-note">Clean Steam install step-by-step in terminal. Run each block in order:</p>
 
@@ -255,10 +255,6 @@ unzip -o /tmp/sisyphus15.zip -d "$WK/BepInEx/plugins"</pre>
   <p class="cli-foot"><a href="#install-video">Watch 1:19 video walkthrough →</a></p>
 </aside>
 
-</div>
-
-<div id="footer" class="wrap">
-  <p>Unofficial fan-made content. Not affiliated with or endorsed by the developers of White Knuckle.</p>
 </div>
 
 <script src="./app.js"></script>
